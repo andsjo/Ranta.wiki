@@ -7,4 +7,4 @@ Welcome to the Ranta wiki!
 - **Krav** (_Kundansvarig_), [se länk](https://github.com/andsjo/Ranta/wiki/2-Krav)
 - **Arkitektur** (_Arkitekt_), [se länk](https://github.com/andsjo/Ranta/wiki/3-Arkitektur)
 - **Design-Utveckling-Implementation-Drift** (_Utvecklingsansvarig_), [se länk](https://github.com/andsjo/Ranta/wiki/4-Design-och-utveckling)
-- **Test** (_Testansvarig_ ), se länk
+- **Test** (_Testansvarig_ ), [se länk](/andsjo/Ranta/wiki/5-Testning)
