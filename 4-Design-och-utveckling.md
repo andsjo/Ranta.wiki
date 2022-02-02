@@ -35,5 +35,3 @@ Filer (och paket) för kod är i analogi med arkitekturen (ger spårbarhet)
 Read more: http://www.businessdictionary.com/definition/release-date.html
 
 ## Driftsanvisningar
-
-## Systemdokumentation
