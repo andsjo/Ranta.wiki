@@ -14,18 +14,18 @@ Innan design av källkoden börjar så är det bra att fundera på hur ansvars- 
 
 Ansvarsfördelning skall/bör utnyttja strukturen i den valda Arkitekturen men också **passa för en kommande design av koden**.
 
-![Ansvarsfördelning 1](https://github.com/andsjo/Ranta/blob/main/Wiki-files/Ansvar1.png)
+![Ansvarsfördelning 1](/andsjo/Ranta/blob/main/Wiki-files/Ansvar1.png)
 
-![Ansvarsfördelning 2](https://github.com/andsjo/Ranta/blob/main/Wiki-files/Ansvar2.png)
+![Ansvarsfördelning 2](/andsjo/Ranta/blob/main/Wiki-files/Ansvar2.png)
 
 ### Fil-beroenden  
 Filer (och paket) för kod är i analogi med arkitekturen (ger spårbarhet)
 
-![Ansvarsfördelning 2](https://github.com/andsjo/Ranta/blob/main/Wiki-files/Design-filer.png) 
+![Ansvarsfördelning 2](/andsjo/Ranta/blob/main/Wiki-files/Design-filer.png) 
 
 ### Filkataloger för kod  
 
-![Ansvarsfördelning 2](https://github.com/andsjo/Ranta/blob/main/Wiki-files/Kataloger-filer.png)
+![Ansvarsfördelning 2](/andsjo/Ranta/blob/main/Wiki-files/Kataloger-filer.png)
 
 ## Implementation i driftsmiljö
 
