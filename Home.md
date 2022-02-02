@@ -8,3 +8,4 @@ Welcome to the Ranta wiki!
 - **Arkitektur** (_Arkitekt_), [se länk](/andsjo/Ranta/wiki/3-Arkitektur)
 - **Design-Utveckling-Implementation-Drift** (_Utvecklingsansvarig_), [se länk](/andsjo/Ranta/wiki/4-Design-och-utveckling)
 - **Test** (_Testansvarig_ ), [se länk](/andsjo/Ranta/wiki/5-Testning)
+- **Systemdokumentation** (_Alla utvecklare_) [se länk](/andsjo/Ranta/wiki/6-Systemdokumentation)
