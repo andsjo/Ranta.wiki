@@ -1,0 +1,1 @@
+Här kommer information om hur systemet skall dokumenteras.
