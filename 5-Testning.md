@@ -1,0 +1,1 @@
+Den här sidan skall informera om hur applikationen testas.
